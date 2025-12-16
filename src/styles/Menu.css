@@ -1,0 +1,68 @@
+/* Common variables */
+:root {
+  --textblack: #404646; /* use with var(--textblack) */
+}
+
+/* Menu page container styling */
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  width: 100%;
+  margin-top: 30px;
+}
+
+/* Styling for the containers wrapper */
+.containers {
+  display: flex;
+  flex-direction: column; /* Stack containers vertically */
+  align-items: center; /* Center containers horizontally */
+  justify-content: center;
+  gap: 30px; /* Space between containers */
+  padding: 40px 20px;
+}
+
+/* Styling for the individual container */
+.container {
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  max-width: 600px;
+  width: 50vw; /* Ensure all containers have the same width */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for containers */
+.container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  background-color: #f0f0f0;
+}
+
+/* Styling for the container text */
+.container h2 {
+  font-size: 1.5rem;
+  color: var(--textblack);
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: var(--textblack);
+  font-size: 1rem;
+}
+
+/* Styling for the links */
+.container-link {
+  text-decoration: none; /* Remove default underline from links */
+}
+
+@media (max-width: 600px) {
+  .container {
+    min-width: 150px;
+  }
+}

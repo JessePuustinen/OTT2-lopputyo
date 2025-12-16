@@ -1,0 +1,96 @@
+/* Root Variables */
+:root {
+  --textblack: #404646; /* Use with var(--textblack) */
+}
+
+/* Container for the leaderboard page */
+.leaderboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Aligns the content towards the top */
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px; /* Move the container up slightly */
+}
+
+/* Leaderboard List */
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.3); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* Blur effect */
+  border-radius: 10px;
+  width: 80vw;
+  padding: 50px 0;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Individual Leaderboard Item */
+.leaderboard-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  max-width: 300px;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 5px;
+  margin: 8px 0;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+.leaderboard-item:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Rank Styling */
+.rank {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #81c4c9; /* Highlighted rank color */
+}
+
+/* Username Styling */
+.username {
+  flex-grow: 1;
+  text-align: left;
+  padding-left: 10px;
+  color: var(--textblack);
+}
+
+/* Score Styling */
+.score {
+  color: #404646;
+  font-size: 1.1rem;
+}
+
+/* Message when there’s no data */
+.no-data {
+  font-size: 1rem;
+  color: var(--textblack);
+  margin-top: 10px;
+}
+
+.pagination-controls {
+  margin: 20px 0;
+}
+
+.pagination-controls button {
+  margin: 0 10px;
+  background-color: #f0f0f0;
+  color: #404646;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 5px;
+}
+
+.pagination-controls button:hover {
+  background-color: #e4e4e4;
+}

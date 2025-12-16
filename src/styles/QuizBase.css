@@ -1,0 +1,183 @@
+/* Common variables */
+:root {
+  --textblack: #404646; /* use with var(--textblack) */
+}
+
+/* QuickQuiz Page container styling */
+.quickquiz-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center everything horizontally */
+  justify-content: flex-start; /* Align content to the top */
+  box-sizing: border-box;
+  text-align: center; /* Ensure the text is also centered */
+  margin-top: 30px;
+}
+
+.question-progress {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 1.2rem;
+  color: var(--textblack);
+  font-weight: bold;
+}
+
+/* Styling for quiz content */
+.quiz-content {
+  background-color: rgba(255, 255, 255, 0.3); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* Background blur effect */
+  border-radius: 10px;
+  padding: 80px 10px; /* Increased padding for more space inside the container */
+  width: 80vw; /* Ensure it takes up most of the available space */
+  max-width: 800px; /* Increased max width for larger size */
+  box-sizing: border-box;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Deeper shadow for more effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 20px; /* Add some margin from the title */
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-content h2 {
+  padding: 0 20px;
+}
+
+/* Options Styling */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 0 100px;
+}
+
+.option-button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background-color: #7acace;
+  color: var(--textblack);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 45%; /* Adjust width for two options per row */
+  max-width: 200px;
+}
+
+.option-button.correct {
+  background-color: rgb(12, 161, 12);
+  color: white;
+}
+
+.option-button.wrong {
+  background-color: rgb(208, 3, 3);
+  color: white;
+}
+
+.selected {
+  background-color: #788ed6; /* Highlight selected option */
+}
+
+.selected:hover {
+  background-color: #8ea3e7;
+}
+
+/* Bottom row for the second set of options */
+.bottom-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+@keyframes animaatioFade {
+  0% {
+    opacity: 0;
+    transform: scale(0.3); /* Kuinka pienenä aloittaa */
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.results-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Pähee musta background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999; /* Menee muiden elementtien päälle */
+  opacity: 0;
+}
+
+.results-popup.show {
+  opacity: 1;
+}
+
+.results-box {
+  background-color: white;
+  padding: 80px;
+  border-radius: 15px; /* Luo pyöreän kulmat result boxiin */
+  width: 90%;
+  max-width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  animation: animaatioFade 0.5s ease-out; /* Animaation pituus */
+}
+
+.results-list {
+  margin-top: 60px;
+}
+
+.result-item {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ccc; /* Luo viivat kysymysten alle */
+  padding-bottom: 10px;
+}
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.correct {
+  color: green;
+  font-weight: bold;
+}
+
+.wrong {
+  color: red;
+  font-weight: bold;
+}
+
+.results-box h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 800px) {
+  .options {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-width: 80px;
+  }
+  .bottom-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-width: 80px;
+  }
+  .option-button {
+    padding: 12px 5px;
+  }
+}

@@ -1,0 +1,93 @@
+/* Common variables */
+:root {
+  --textblack: #212424; /* use with var(--textblack) */
+}
+
+/* Basic page styling */
+.app,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    to right,
+    #d9ebec,
+    #b7e6e8,
+    #97e4e8
+  ); /* Gradient background */
+  box-sizing: border-box; /* Ensure padding/borders are part of element's width/height */
+  min-width: 276px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: var(--textblack); /* Text color */
+  font-weight: bold;
+}
+
+/* Main Content Section */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center the content horizontally */
+  justify-content: flex-start; /* Align the content at the top */
+  margin-top: 3rem; /* Add margin-top to avoid content being hidden behind the navbar */
+}
+
+/* Styling for all BACK and START QUIZ buttons */
+/* Button container */
+.backstart-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Button styling */
+.start-button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  background-color: #7acace;
+  color: var(--textblack);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  margin-top: 20px;
+  min-width: 110px;
+}
+
+/* Button hover effect */
+.start-button:hover {
+  background-color: rgba(140, 210, 210, 0.9);
+}
+
+/* Button styling */
+.back-button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  background-color: #949999;
+  color: var(--textblack);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  margin-top: 20px;
+  text-decoration: none;
+  min-width: 70px;
+}
+
+/* Button hover effect */
+.back-button:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 500px) {
+  .backstart-buttons {
+    margin-top: 1rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+}

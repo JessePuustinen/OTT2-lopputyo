@@ -1,0 +1,68 @@
+/* Common variables */
+:root {
+  --textblack: #404646; /* use with var(--textblack) */
+}
+
+.selected {
+  background-color: #007bff; /* Change this to any color you prefer */
+  color: white;
+}
+
+.selected h2 {
+  font-weight: bold;
+}
+
+/* Category icons */
+.category-icon {
+  font-size: 1.5rem; /* Adjust icon size */
+  color: var(--textblack); /* Icon color */
+}
+
+.quiz-selection {
+  display: flex;
+  flex-direction: column; /* Stack containers vertically */
+  align-items: center; /* Center containers horizontally */
+  justify-content: center;
+  max-width: 800px;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Deeper shadow for more effect */
+  background-color: rgba(255, 255, 255, 0.3); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* Background blur effect */
+  border-radius: 10px;
+  padding: 2.5rem 5rem; /* Increased padding for more space inside the container */
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 700px;
+  width: 50vw;
+  margin-bottom: 1rem;
+}
+
+.row:nth-child(4) {
+  margin-top: 2rem;
+}
+
+@media (max-width: 700px) {
+  .quiz-selection {
+    width: 80vw;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .row .container {
+    width: 100%;
+  }
+
+  .row:nth-child(4) {
+    width: 70%;
+    min-width: 80px;
+  }
+}
